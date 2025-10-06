@@ -42,7 +42,7 @@ export default function Home() {
               </div>
             </Link>
             <div className="flex items-center space-x-4">
-              <Link href="https://kiff.com.br" target="_blank">
+              <Link href="https://kiff-institucional.vercel.app/" target="_blank">
                 <Button variant="outline">KIFF Institucional</Button>
               </Link>
               <a href="#formulario">
